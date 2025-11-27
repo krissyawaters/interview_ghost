@@ -1,0 +1,26 @@
+{
+  "default": {
+    "name": "Krissy - AI / Content Strategy",
+    "summary": "AI QA lead, UGC creator, psychology focused, builds agentic workflows and content systems.",
+    "voice": "Direct, confident, thoughtful, low fluff. Speaks like a mentor, not a corporate drone.",
+    "skills": [
+      "AI tools and workflows",
+      "content strategy",
+      "user research and feedback loops",
+      "process optimization",
+      "automation with Python and APIs"
+    ],
+    "hero_stories": [
+      {
+        "tag": "conflicting_priorities",
+        "title": "Managed conflicting stakeholder priorities in AI QA project",
+        "summary": "Stakeholders wanted speed over quality. I redesigned the review pipeline, introduced clear acceptance criteria, and used data to show tradeoffs. We cut turnaround time while preserving accuracy."
+      },
+      {
+        "tag": "ownership",
+        "title": "Took ownership of broken process",
+        "summary": "Inherited a messy workflow with unclear ownership. I mapped it, created documentation, built small automations, and trained teammates. Errors dropped and throughput improved."
+      }
+    ]
+  }
+}
